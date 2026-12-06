@@ -59,10 +59,21 @@ header{position:sticky;top:12px;z-index:10;padding:0 16px}
 .price .desc{margin:0;font-size:15px;line-height:1.6;color:#AEBBD0}
 .featured{border:1px solid rgba(91,155,255,.7);background:rgba(11,95,255,.14);box-shadow:0 8px 40px rgba(11,95,255,.3),inset 0 1px 0 rgba(255,255,255,.12)}
 .featured .tag{color:#7DB2FF}
+.faq{display:grid;gap:12px;max-width:860px}
+.faq details{padding:20px 24px}
+.faq summary{cursor:pointer;list-style:none;font-weight:600;font-size:17px;color:#FFFFFF;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:'+';color:#7DB2FF;font-size:22px;line-height:1}
+.faq details[open] summary:after{content:'–'}
+.faq details p{margin:12px 0 0;font-size:15px;line-height:1.65;color:#AEBBD0}
+footer a{color:#AEBBD0}
 @media (max-width:860px){header{position:static}}
 @media (max-width:600px){h1{font-size:38px!important}.h2{font-size:30px}.nav nav{gap:14px}}
 @media (prefers-reduced-transparency:reduce){.glass,.btn-ghost{-webkit-backdrop-filter:none;backdrop-filter:none;background:#111B2D}}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"SafeApex","slogan":"The essence of trust is safety","description":"Security check-ups, IT setup and support for small businesses in Edison and Central New Jersey.","url":"https://imatharva79-svg.github.io/safeapex/","image":"https://imatharva79-svg.github.io/safeapex/og-image.png","email":"safeapexsecurity@gmail.com","founder":{"@type":"Person","name":"Atharva Sharma"},"address":{"@type":"PostalAddress","addressLocality":"Edison","addressRegion":"NJ","addressCountry":"US"},"areaServed":["Edison, NJ","Metuchen, NJ","Iselin, NJ","Piscataway, NJ","New Brunswick, NJ"],"priceRange":"$99-$199","makesOffer":{"@type":"Offer","name":"Founding Security Check-Up","price":"99","priceCurrency":"USD"}}
+</script>
 </head>
 <body>
 <div class="glow" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
@@ -78,6 +89,7 @@ header{position:sticky;top:12px;z-index:10;padding:0 16px}
 <a href="#trust">Our promises</a>
 <a href="#pricing">Pricing</a>
 <a href="#about">About</a>
+<a href="#faq">FAQ</a>
 <a href="#contact" class="btn">Book a check-up</a>
 </nav>
 </div>
@@ -175,6 +187,22 @@ header{position:sticky;top:12px;z-index:10;padding:0 16px}
 </div>
 </section>
 
+<section id="faq" class="section" style="padding-top: 0">
+<div class="wrap">
+<h2 class="h2">Questions people ask</h2>
+<p class="lead">Straight answers before you book.</p>
+<div class="faq">
+<details class="glass"><summary>Do you need my passwords?</summary><p>No. We never ask you to write down or send a password. When we need to see a setting, you or your staff log in and we look over your shoulder. Any temporary access we use is removed when we finish.</p></details>
+<details class="glass"><summary>Will the check-up slow down or break anything?</summary><p>No. The check-up only looks at settings and takes notes. Nothing is installed, changed or deleted, so your team can keep working while we're there.</p></details>
+<details class="glass"><summary>What if you find something serious?</summary><p>We tell you right away, in plain English, and explain what it means for your business. Nothing gets fixed without your written OK, and only after a working backup exists.</p></details>
+<details class="glass"><summary>Do I have to buy the Care Plan or any fixes?</summary><p>No. The report is yours to keep. You can fix the items yourself, hand them to someone else, or ask us for a flat-fee quote. The Care Plan is optional and you can cancel any time.</p></details>
+<details class="glass"><summary>When do I pay?</summary><p>You pay the $99 founding price when the report is delivered. If the check-up stops before the report is delivered, nothing is owed.</p></details>
+<details class="glass"><summary>Who actually does the work?</summary><p>Atharva Sharma, the founder, does every check-up personally. He lives in Edison and studies Information Technology with a cybersecurity concentration at NJIT.</p></details>
+<details class="glass"><summary>What happens to the information I give you?</summary><p>It's used only to contact you and do the work you asked for. We don't sell or share it, and we don't copy or keep your files or customer data. See our <a href="privacy.html">privacy note</a> for details.</p></details>
+</div>
+</div>
+</section>
+
 <section id="contact" class="section" style="padding-top: 0">
 <div class="wrap glass featured" style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center; padding: 40px">
 <div style="flex: 999 1 480px">
@@ -192,7 +220,7 @@ header{position:sticky;top:12px;z-index:10;padding:0 16px}
 <footer style="padding: 0 16px 24px">
 <div class="wrap glass" style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; padding: 20px 24px; font-size: 14px; color: #8A9AB3; border-radius: 14px">
 <span>© 2026 SafeApex · The essence of trust is safety · Edison, New Jersey</span>
-<span>Serving Edison, Metuchen, Iselin, Piscataway, New Brunswick and nearby</span>
+<span>Serving Edison, Metuchen, Iselin, Piscataway, New Brunswick and nearby · <a href="privacy.html">Privacy</a></span>
 </div>
 </footer>
 
