@@ -15,105 +15,159 @@
 <meta property="og:image:alt" content="SafeApex: security check-ups for small businesses in Edison and Central New Jersey">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://imatharva79-svg.github.io/safeapex/og-image.png">
-<meta name="theme-color" content="#0E1726">
+<meta name="theme-color" content="#070D18">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 32'%3E%3Cpath d='M14 2 L26 6 V15 C26 23 20.5 28 14 30 C7.5 28 2 23 2 15 V6 Z' fill='%230E1726' stroke='%235B9BFF' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M9 16 L13 20 L20 12' fill='none' stroke='%23FFFFFF' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F6F7F9}
-a{color:#0B5FFF}a:hover{color:#0848C2}
-h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
-@media (max-width:600px){h1{font-size:38px!important}h2{font-size:30px!important}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+section{scroll-margin-top:96px}
+body{margin:0;background:#070D18;color:#E6ECF5;font-family:Inter,system-ui,sans-serif;min-height:100vh}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;color:#FFFFFF}
+a{color:#7DB2FF}
+.glow{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.glow span{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+.glow .b1{width:520px;height:520px;background:#0B5FFF;top:-140px;left:-120px}
+.glow .b2{width:460px;height:460px;background:#6A3DFF;top:30%;right:-160px;opacity:.4}
+.glow .b3{width:420px;height:420px;background:#00B3A4;bottom:-160px;left:25%;opacity:.3}
+.glass{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-radius:18px;-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);box-shadow:0 8px 32px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.08)}
+.wrap{max-width:1160px;margin:0 auto}
+.section{padding:88px 24px}
+.lead{margin:12px 0 40px;font-size:17px;color:#AEBBD0;max-width:640px;line-height:1.6}
+.h2{margin:0;font-size:38px;letter-spacing:-.8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{padding:28px}
+.card h3{margin:0 0 10px;font-size:20px}
+.card p{margin:0;font-size:15px;line-height:1.6;color:#AEBBD0}
+.num{margin:0 0 12px!important;font-family:'Space Grotesk',sans-serif;font-size:28px!important;font-weight:700;color:#7DB2FF!important}
+.btn{display:inline-block;background:linear-gradient(135deg,#2B7BFF,#0B5FFF);color:#FFFFFF;text-decoration:none;padding:16px 24px;border-radius:12px;font-weight:600;font-size:16px;box-shadow:0 6px 24px rgba(11,95,255,.45);border:1px solid rgba(255,255,255,.18)}
+.btn:hover{filter:brightness(1.1);color:#FFFFFF}
+.btn-ghost{display:inline-block;color:#FFFFFF;text-decoration:none;padding:16px 24px;border-radius:12px;font-weight:600;font-size:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#FFFFFF}
+header{position:sticky;top:12px;z-index:10;padding:0 16px}
+.nav{max-width:1160px;margin:12px auto 0;padding:14px 20px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;border-radius:16px}
+.nav nav{display:flex;flex-wrap:wrap;gap:22px;align-items:center;font-size:15px}
+.nav nav a{color:#C9D3E3;text-decoration:none}
+.nav nav a:hover{color:#FFFFFF}
+.nav nav a.btn{padding:11px 18px;font-size:15px;color:#FFFFFF}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;box-shadow:0 0 10px currentColor}
+.price{padding:32px;display:flex;flex-direction:column;gap:12px}
+.price .tag{margin:0;font-weight:600;color:#AEBBD0}
+.price .amt{margin:0;font-family:'Space Grotesk',sans-serif;font-size:44px;font-weight:700;color:#FFFFFF}
+.price .amt span{font-size:18px;font-weight:500;color:#AEBBD0}
+.price .desc{margin:0;font-size:15px;line-height:1.6;color:#AEBBD0}
+.featured{border:1px solid rgba(91,155,255,.7);background:rgba(11,95,255,.14);box-shadow:0 8px 40px rgba(11,95,255,.3),inset 0 1px 0 rgba(255,255,255,.12)}
+.featured .tag{color:#7DB2FF}
+@media (max-width:860px){header{position:static}}
+@media (max-width:600px){h1{font-size:38px!important}.h2{font-size:30px}.nav nav{gap:14px}}
+@media (prefers-reduced-transparency:reduce){.glass,.btn-ghost{-webkit-backdrop-filter:none;backdrop-filter:none;background:#111B2D}}
 </style>
 </head>
 <body>
-<div style="font-family: Inter, system-ui, sans-serif; color: #0E1726; background: #F6F7F9; min-height: 100vh">
+<div class="glow" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
 
-<header style="background: #0E1726; color: #FFFFFF">
-<div style="max-width: 1160px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<header>
+<div class="nav glass">
 <div style="display: flex; align-items: center; gap: 10px">
 <svg width="28" height="32" viewBox="0 0 28 32" aria-hidden="true"><path d="M14 2 L26 6 V15 C26 23 20.5 28 14 30 C7.5 28 2 23 2 15 V6 Z" fill="none" stroke="#5B9BFF" stroke-width="2.5" stroke-linejoin="round"></path><path d="M9 16 L13 20 L20 12" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.3px">Safe<span style="color: #5B9BFF">Apex</span></span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.3px; color: #FFFFFF">Safe<span style="color: #5B9BFF">Apex</span></span>
 </div>
-<nav style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 15px">
-<a href="#services" style="color: #C9D3E3; text-decoration: none">Services</a>
-<a href="#pricing" style="color: #C9D3E3; text-decoration: none">Pricing</a>
-<a href="#about" style="color: #C9D3E3; text-decoration: none">About</a>
-<a href="#contact" style="background: #0B5FFF; color: #FFFFFF; text-decoration: none; padding: 12px 18px; border-radius: 8px; font-weight: 600">Book a check-up</a>
+<nav>
+<a href="#services">Services</a>
+<a href="#trust">Our promises</a>
+<a href="#pricing">Pricing</a>
+<a href="#about">About</a>
+<a href="#contact" class="btn">Book a check-up</a>
 </nav>
 </div>
 </header>
 
-<section style="background: #0E1726; color: #FFFFFF; padding: 72px 24px 96px">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<section style="padding: 72px 24px 88px">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <div style="flex: 999 1 520px; min-width: 0">
-<p style="margin: 0 0 16px; color: #5B9BFF; font-weight: 600; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase">The essence of trust is safety</p>
+<p style="margin: 0 0 16px; color: #7DB2FF; font-weight: 600; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase">The essence of trust is safety</p>
 <h1 style="margin: 0; font-size: 56px; line-height: 1.05; letter-spacing: -1.5px">Security and IT for small businesses that don't have an IT person.</h1>
 <p style="margin: 24px 0 0; font-size: 19px; line-height: 1.6; color: #C9D3E3; max-width: 560px">We lock down your email, devices, Wi-Fi and backups, set up your tech the right way, and help when something breaks. Plain English, flat prices, no long contracts. Based in Edison, serving Central Jersey.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px">
-<a href="#contact" style="background: #0B5FFF; color: #FFFFFF; text-decoration: none; padding: 16px 24px; border-radius: 8px; font-weight: 600; font-size: 16px">Get a Security Check-Up</a>
-<a href="#services" style="color: #FFFFFF; text-decoration: none; padding: 16px 24px; border-radius: 8px; font-weight: 600; font-size: 16px; border: 1px solid #3A4A63">See services</a>
+<a href="#contact" class="btn">Get a Security Check-Up</a>
+<a href="#services" class="btn-ghost">See services</a>
 </div>
 </div>
-<div style="flex: 1 1 340px; background: #16233A; border: 1px solid #26354F; border-radius: 16px; padding: 28px">
+<div class="glass" style="flex: 1 1 340px; padding: 28px">
 <p style="margin: 0 0 16px; font-weight: 600; font-size: 15px; color: #FFFFFF">What a check-up looks at</p>
 <div style="display: flex; flex-direction: column; gap: 14px; font-size: 15px; color: #C9D3E3">
-<div style="display: flex; gap: 12px; align-items: center"><span style="width: 10px; height: 10px; border-radius: 50%; background: #3FB97A; flex: none"></span>Email accounts and multi-factor login</div>
-<div style="display: flex; gap: 12px; align-items: center"><span style="width: 10px; height: 10px; border-radius: 50%; background: #F2B33D; flex: none"></span>Passwords and shared logins</div>
-<div style="display: flex; gap: 12px; align-items: center"><span style="width: 10px; height: 10px; border-radius: 50%; background: #3FB97A; flex: none"></span>Laptops, updates and antivirus</div>
-<div style="display: flex; gap: 12px; align-items: center"><span style="width: 10px; height: 10px; border-radius: 50%; background: #E5534B; flex: none"></span>Wi-Fi, router and remote access</div>
-<div style="display: flex; gap: 12px; align-items: center"><span style="width: 10px; height: 10px; border-radius: 50%; background: #F2B33D; flex: none"></span>Backups and whether they restore</div>
+<div style="display: flex; gap: 12px; align-items: center"><span class="dot" style="background: #3FB97A; color: #3FB97A"></span>Email accounts and multi-factor login</div>
+<div style="display: flex; gap: 12px; align-items: center"><span class="dot" style="background: #F2B33D; color: #F2B33D"></span>Passwords and shared logins</div>
+<div style="display: flex; gap: 12px; align-items: center"><span class="dot" style="background: #3FB97A; color: #3FB97A"></span>Laptops, updates and antivirus</div>
+<div style="display: flex; gap: 12px; align-items: center"><span class="dot" style="background: #E5534B; color: #E5534B"></span>Wi-Fi, router and remote access</div>
+<div style="display: flex; gap: 12px; align-items: center"><span class="dot" style="background: #F2B33D; color: #F2B33D"></span>Backups and whether they restore</div>
 </div>
 <p style="margin: 20px 0 0; font-size: 13px; color: #8A9AB3">You get a 1-page report: green, yellow, red, with the top 5 fixes.</p>
 </div>
 </div>
 </section>
 
-<section id="services" style="padding: 88px 24px">
-<div style="max-width: 1160px; margin: 0 auto">
-<h2 style="margin: 0; font-size: 38px; letter-spacing: -0.8px">Services</h2>
-<p style="margin: 12px 0 40px; font-size: 17px; color: #4A5568; max-width: 620px">Start with a check-up. Keep what you need.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
-<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 12px; padding: 28px"><h3 style="margin: 0 0 10px; font-size: 20px">Security Check-Up</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">A 2-hour review of your accounts, devices, network and backups, with a plain-English report and the fixes that matter most.</p></div>
-<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 12px; padding: 28px"><h3 style="margin: 0 0 10px; font-size: 20px">Office Tech Setup</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">Google Workspace or Microsoft 365, business email on your domain, new laptops, printers and shared drives, set up securely from day one.</p></div>
-<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 12px; padding: 28px"><h3 style="margin: 0 0 10px; font-size: 20px">Compliance Paperwork</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">Written security plans for tax preparers under the FTC Safeguards Rule, and basic HIPAA security checklists for medical and dental offices.</p></div>
-<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 12px; padding: 28px"><h3 style="margin: 0 0 10px; font-size: 20px">Phishing and Scam Training</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">A short session for your staff on fake invoices, wire-fraud emails and texts, plus practice emails so they learn to spot them.</p></div>
-<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 12px; padding: 28px"><h3 style="margin: 0 0 10px; font-size: 20px">AI Setup, Done Safely</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">AI tools that save your team hours, like auto-replies and document helpers, with a simple AI use policy so client data never ends up where it shouldn't.</p></div>
-<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 12px; padding: 28px"><h3 style="margin: 0 0 10px; font-size: 20px">Monthly Care Plan</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">Updates, backup checks, breach alerts for your email domain, and someone to contact when things go wrong.</p></div>
+<section id="services" class="section">
+<div class="wrap">
+<h2 class="h2">Services</h2>
+<p class="lead">Start with a check-up. Keep what you need.</p>
+<div class="grid">
+<div class="glass card"><h3>Security Check-Up</h3><p>A 2-hour review of your accounts, devices, network and backups, with a plain-English report and the fixes that matter most.</p></div>
+<div class="glass card"><h3>Office Tech Setup</h3><p>Google Workspace or Microsoft 365, business email on your domain, new laptops, printers and shared drives, set up securely from day one.</p></div>
+<div class="glass card"><h3>Compliance Paperwork</h3><p>Written security plans for tax preparers under the FTC Safeguards Rule, and basic HIPAA security checklists for medical and dental offices.</p></div>
+<div class="glass card"><h3>Phishing and Scam Training</h3><p>A short session for your staff on fake invoices, wire-fraud emails and texts, plus practice emails so they learn to spot them.</p></div>
+<div class="glass card"><h3>AI Setup, Done Safely</h3><p>AI tools that save your team hours, like auto-replies and document helpers, with a simple AI use policy so client data never ends up where it shouldn't.</p></div>
+<div class="glass card"><h3>Monthly Care Plan</h3><p>Updates, backup checks, breach alerts for your email domain, and someone to contact when things go wrong.</p></div>
 </div>
 </div>
 </section>
 
 <section id="how" style="padding: 0 24px 88px">
-<div style="max-width: 1160px; margin: 0 auto">
-<h2 style="margin: 0; font-size: 38px; letter-spacing: -0.8px">How it works</h2>
-<p style="margin: 12px 0 40px; font-size: 17px; color: #4A5568; max-width: 620px">Three steps. You stay in control the whole time.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
-<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 12px; padding: 28px"><p style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 700; color: #0B5FFF">1</p><h3 style="margin: 0 0 10px; font-size: 20px">Book with a 2-minute form</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">Tell us about your office. We reply within 2 business days to pick a time.</p></div>
-<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 12px; padding: 28px"><p style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 700; color: #0B5FFF">2</p><h3 style="margin: 0 0 10px; font-size: 20px">2-hour check-up, nothing changed</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">You sign a one-page permission form first. We only look and take notes. Your staff type their own passwords.</p></div>
-<div style="background: #FFFFFF; border: 1px solid #E2E6EC; border-radius: 12px; padding: 28px"><p style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 700; color: #0B5FFF">3</p><h3 style="margin: 0 0 10px; font-size: 20px">1-page report within 2 days</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">Green, yellow, red for each area, plus your top 5 fixes. Fix them yourself, or have us help.</p></div>
+<div class="wrap">
+<h2 class="h2">How it works</h2>
+<p class="lead">Three steps. You stay in control the whole time.</p>
+<div class="grid">
+<div class="glass card"><p class="num">1</p><h3>Book with a 2-minute form</h3><p>Tell us about your office. We reply within 2 business days to pick a time.</p></div>
+<div class="glass card"><p class="num">2</p><h3>2-hour check-up, nothing changed</h3><p>You sign a one-page permission form first. We only look and take notes. Your staff type their own passwords.</p></div>
+<div class="glass card"><p class="num">3</p><h3>1-page report within 2 days</h3><p>Green, yellow, red for each area, plus your top 5 fixes. Fix them yourself, or have us help.</p></div>
 </div>
 </div>
 </section>
 
-<section id="pricing" style="padding: 88px 24px; background: #FFFFFF; border-top: 1px solid #E2E6EC; border-bottom: 1px solid #E2E6EC">
-<div style="max-width: 1160px; margin: 0 auto">
-<h2 style="margin: 0; font-size: 38px; letter-spacing: -0.8px">Launch pricing</h2>
-<p style="margin: 12px 0 40px; font-size: 17px; color: #4A5568; max-width: 680px">SafeApex is new, so our first 10 businesses get founding-client prices. In return, we ask for an honest review if you're happy with the work.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
-<div style="border: 2px solid #0B5FFF; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-weight: 600; color: #0B5FFF">Founding Check-Up · first 10 businesses</p><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700">$99</p><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">A full 2-hour Security Check-Up and 1-page report with your top 5 fixes. Regular price $199. No contract.</p></div>
-<div style="border: 1px solid #E2E6EC; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-weight: 600; color: #4A5568">Founding Care Plan</p><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700">$79<span style="font-size: 18px; font-weight: 500; color: #4A5568">/mo</span></p><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">Updates, backup checks, breach alerts and support. Regular price from $99/mo. Cancel any time.</p></div>
-<div style="border: 1px solid #E2E6EC; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-weight: 600; color: #4A5568">Setups and fixes</p><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700">Flat fee</p><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5568">Office tech setup, fixes, security plans and training, quoted as one flat price before any work starts. No surprise bills.</p></div>
+<section id="trust" style="padding: 0 24px 88px">
+<div class="wrap">
+<h2 class="h2">Why you can trust us</h2>
+<p class="lead">Letting someone look at your systems is a big ask. These are the rules we put in writing and sign before every job.</p>
+<div class="grid">
+<div class="glass card"><p class="num">&#10003;</p><h3>Written permission first</h3><p>Nothing is checked until you sign a one-page form that lists exactly what we will and won't look at.</p></div>
+<div class="glass card"><p class="num">&#10003;</p><h3>We look, we don't touch</h3><p>The check-up changes nothing. Any fix happens only after you say yes in writing, and only once a working backup exists.</p></div>
+<div class="glass card"><p class="num">&#10003;</p><h3>Your passwords stay yours</h3><p>We never ask you to write down or send a password. Your staff type their own, and any temporary access is removed when we finish.</p></div>
+<div class="glass card"><p class="num">&#10003;</p><h3>Your data stays private</h3><p>We don't copy, keep or share your files, customer data or passwords. The report goes only to the person who signs.</p></div>
+<div class="glass card"><p class="num">&#10003;</p><h3>Clear price, no contract</h3><p>You know the price before we start. You can stop at any time, and you owe nothing if we stop before the report is delivered.</p></div>
+<div class="glass card"><p class="num">&#10003;</p><h3>A real, local person</h3><p>You deal with Atharva directly, an Edison local studying cybersecurity at NJIT, not a call center. Email any time with questions.</p></div>
 </div>
 </div>
 </section>
 
-<section id="about" style="padding: 88px 24px">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
+<section id="pricing" class="section" style="padding-top: 0">
+<div class="wrap">
+<h2 class="h2">Launch pricing</h2>
+<p class="lead">SafeApex is new, so our first 10 businesses get founding-client prices. In return, we ask for an honest review if you're happy with the work.</p>
+<div class="grid">
+<div class="glass price featured"><p class="tag">Founding Check-Up · first 10 businesses</p><p class="amt">$99</p><p class="desc">A full 2-hour Security Check-Up and 1-page report with your top 5 fixes. Regular price $199. No contract.</p></div>
+<div class="glass price"><p class="tag">Founding Care Plan</p><p class="amt">$79<span>/mo</span></p><p class="desc">Updates, backup checks, breach alerts and support. Regular price from $99/mo. Cancel any time.</p></div>
+<div class="glass price"><p class="tag">Setups and fixes</p><p class="amt">Flat fee</p><p class="desc">Office tech setup, fixes, security plans and training, quoted as one flat price before any work starts. No surprise bills.</p></div>
+</div>
+</div>
+</section>
+
+<section id="about" class="section">
+<div class="wrap glass" style="display: flex; flex-wrap: wrap; gap: 48px; padding: 40px">
 <div style="flex: 1 1 320px">
-<h2 style="margin: 0; font-size: 38px; letter-spacing: -0.8px">Local, and actually reachable</h2>
+<h2 class="h2">Local, and actually reachable</h2>
 </div>
-<div style="flex: 2 1 480px; font-size: 17px; line-height: 1.7; color: #2D3748">
+<div style="flex: 2 1 480px; font-size: 17px; line-height: 1.7; color: #C9D3E3">
 <p style="margin: 0 0 16px">SafeApex was started by Atharva Sharma, an Edison local studying Information Technology with a cybersecurity concentration at NJIT.</p>
 <p style="margin: 0 0 16px">Big IT firms are built for companies with hundreds of people. Small offices get left with a nephew, a YouTube video, or nothing. SafeApex exists to give a 5-person office the same basics a big company has, explained clearly, at a price that makes sense.</p>
 <p style="margin: 0">Every job starts with your written permission and a clear scope. Your data stays yours.</p>
@@ -121,27 +175,26 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 </div>
 </section>
 
-<section id="contact" style="padding: 88px 24px; background: #0E1726; color: #FFFFFF">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center">
+<section id="contact" class="section" style="padding-top: 0">
+<div class="wrap glass featured" style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center; padding: 40px">
 <div style="flex: 999 1 480px">
-<h2 style="margin: 0; font-size: 38px; letter-spacing: -0.8px">Book your Security Check-Up</h2>
+<h2 class="h2">Book your Security Check-Up</h2>
 <p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #C9D3E3">Tell us a little about your office and we'll set up a time. Most check-ups happen within a week.</p>
 </div>
 <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; font-size: 17px">
-<a href="https://docs.google.com/forms/d/e/1FAIpQLSeHFP6ZulIYnjLdXWj3z4q6luxTOs0GetOoBGK_3bY-4ZkRBw/viewform" target="_blank" rel="noopener" style="background: #0B5FFF; color: #FFFFFF; text-decoration: none; padding: 16px 24px; border-radius: 8px; font-weight: 600; text-align: center">Book a check-up (2-minute form)</a>
-<p style="margin: 0; font-size: 15px; color: #C9D3E3; text-align: center">Or email <a href="mailto:safeapexsecurity@gmail.com" style="color: #5B9BFF; text-decoration: none; font-weight: 600">safeapexsecurity@gmail.com</a></p>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSeHFP6ZulIYnjLdXWj3z4q6luxTOs0GetOoBGK_3bY-4ZkRBw/viewform" target="_blank" rel="noopener" class="btn" style="text-align: center">Book a check-up (2-minute form)</a>
+<p style="margin: 0; font-size: 15px; color: #C9D3E3; text-align: center">Or email <a href="mailto:safeapexsecurity@gmail.com" style="color: #7DB2FF; text-decoration: none; font-weight: 600">safeapexsecurity@gmail.com</a></p>
 <p style="margin: 0; font-size: 14px; color: #8A9AB3; text-align: center">We reply within 2 business days. Your answers go only to SafeApex and are never shared.</p>
 </div>
 </div>
 </section>
 
-<footer style="background: #0A111D; color: #8A9AB3; padding: 28px 24px; font-size: 14px">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between">
+<footer style="padding: 0 16px 24px">
+<div class="wrap glass" style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; padding: 20px 24px; font-size: 14px; color: #8A9AB3; border-radius: 14px">
 <span>© 2026 SafeApex · The essence of trust is safety · Edison, New Jersey</span>
 <span>Serving Edison, Metuchen, Iselin, Piscataway, New Brunswick and nearby</span>
 </div>
 </footer>
 
-</div>
 </body>
 </html>
