@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Security Check-Up Report — SafeApex</title>
+<meta name="description" content="An example of the one-page report every SafeApex client receives after a Security Check-Up.">
+<meta name="theme-color" content="#0E1726">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 32'%3E%3Cpath d='M14 2 L26 6 V15 C26 23 20.5 28 14 30 C7.5 28 2 23 2 15 V6 Z' fill='%230E1726' stroke='%235B9BFF' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cpath d='M9 16 L13 20 L20 12' fill='none' stroke='%23FFFFFF' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#E9EDF3;font-family:Inter,system-ui,sans-serif;color:#0E1726;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2{font-family:'Space Grotesk',system-ui,sans-serif;margin:0}
+.banner{max-width:860px;margin:20px auto 0;background:#FFF4D6;border:1px solid #F2B33D;border-radius:10px;padding:10px 16px;font-size:14px;text-align:center}
+.page{max-width:860px;margin:16px auto 32px;background:#FFFFFF;border-radius:14px;box-shadow:0 4px 24px rgba(0,0,0,.08);overflow:hidden}
+.top{background:#0E1726;color:#FFFFFF;padding:24px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px}
+.top h1{font-size:20px;font-weight:600;color:#C9D3E3}
+.body{padding:24px 32px 28px}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px}
+.sum{border:1px solid #DDE3EC;border-radius:10px;padding:10px 14px}
+.sum .k{font-size:12px;color:#4A5568;text-transform:uppercase;letter-spacing:.5px}
+.sum .v{font-weight:600;font-size:15px;margin-top:2px}
+.bottom{background:#F2F5FA;border-left:4px solid #0B5FFF;border-radius:8px;padding:12px 16px;margin-bottom:22px;font-size:15px}
+h2{font-size:18px;margin:22px 0 10px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:#4A5568;border-bottom:2px solid #DDE3EC;padding:8px 10px}
+td{border-bottom:1px solid #EDF0F5;padding:10px;vertical-align:top}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:600;font-size:12px;white-space:nowrap}
+.g{background:#E2F5EA;color:#1E7A47}.y{background:#FFF1D1;color:#8A5A00}.r{background:#FDE2E0;color:#A3261C}
+ol{margin:0;padding-left:20px}
+ol li{margin-bottom:8px}
+.good li{margin-bottom:4px}
+.foot{border-top:1px solid #EDF0F5;margin-top:22px;padding-top:14px;font-size:12.5px;color:#4A5568}
+.cta{max-width:860px;margin:0 auto 32px;text-align:center;font-size:15px}
+.cta a{display:inline-block;background:#0B5FFF;color:#FFFFFF;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;margin-top:8px}
+@media (max-width:600px){.top,.body{padding:18px}.hide-sm{display:none}table{font-size:13px}td,th{padding:8px 6px}}
+@media print{body{background:#FFFFFF}.banner,.cta{display:none}.page{box-shadow:none;margin:0;max-width:none}}
+</style>
+</head>
+<body>
+<div class="banner"><b>Sample report.</b> &ldquo;Main Street Tax Office&rdquo; is a fictional business made up for this example. Every SafeApex client gets a report like this within 2 days of their check-up.</div>
+<div class="page">
+<div class="top">
+<div class="brand"><svg width="26" height="30" viewBox="0 0 28 32" aria-hidden="true"><path d="M14 2 L26 6 V15 C26 23 20.5 28 14 30 C7.5 28 2 23 2 15 V6 Z" fill="none" stroke="#5B9BFF" stroke-width="2.5" stroke-linejoin="round"></path><path d="M9 16 L13 20 L20 12" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Safe<span style="color: #5B9BFF">Apex</span></span></div>
+<h1>Security Check-Up Report</h1>
+</div>
+<div class="body">
+<div class="summary">
+<div class="sum"><div class="k">Business</div><div class="v">Main Street Tax Office (sample)</div></div>
+<div class="sum"><div class="k">Size</div><div class="v">4 staff, 5 computers</div></div>
+<div class="sum"><div class="k">Prepared by</div><div class="v">SafeApex</div></div>
+<div class="sum"><div class="k">Overall</div><div class="v"><span class="pill y">Yellow: fix soon</span></div></div>
+</div>
+<div class="bottom"><b>Bottom line:</b> Your backups and computers are in decent shape, but email is the biggest risk: 3 of 4 accounts have no multi-factor login, and anyone can send email pretending to be your office.</div>
+
+<h2>Results by area</h2>
+<table>
+<tr><th>Area</th><th>Rating</th><th>What we found</th></tr>
+<tr><td>Email and multi-factor login</td><td><span class="pill r">Red</span></td><td>3 of 4 email accounts have no multi-factor login. A former employee's account is still active.</td></tr>
+<tr><td>Passwords and shared logins</td><td><span class="pill y">Yellow</span></td><td>The tax software login is shared by all staff and written on a note by the front desk.</td></tr>
+<tr><td>Computers: updates and antivirus</td><td><span class="pill g">Green</span></td><td>All 5 computers are up to date with antivirus on. One laptop has no disk encryption.</td></tr>
+<tr><td>Wi-Fi and router</td><td><span class="pill y">Yellow</span></td><td>Clients in the waiting room use the same Wi-Fi as office computers. Router admin password is still the default.</td></tr>
+<tr><td>Backups</td><td><span class="pill g">Green</span></td><td>Client files back up nightly to the cloud. We restored a test file successfully.</td></tr>
+<tr><td>Email domain (SPF, DKIM, DMARC)</td><td><span class="pill r">Red</span></td><td>No DMARC record, so scammers can send email that looks like it comes from your office.</td></tr>
+</table>
+
+<h2>Top 5 fixes, most important first</h2>
+<ol>
+<li><b>Turn on multi-factor login for every email account</b> and close the former employee's account. <span class="hide-sm">Stops most account takeovers.</span> &middot; <i>About 1 hour</i></li>
+<li><b>Add a DMARC record</b> for your email domain. <span class="hide-sm">Stops scammers faking your address to your clients.</span> &middot; <i>15 minutes</i></li>
+<li><b>Give each person their own tax software login</b> and remove the written password. <span class="hide-sm">Shows who did what, as the FTC Safeguards Rule expects.</span> &middot; <i>About 1 hour</i></li>
+<li><b>Create a separate guest Wi-Fi for clients</b> and change the router admin password. &middot; <i>30 minutes</i></li>
+<li><b>Turn on disk encryption</b> on the one remaining laptop. &middot; <i>20 minutes</i></li>
+</ol>
+
+<h2>What's already good</h2>
+<ul class="good">
+<li>Nightly cloud backups that actually restore</li>
+<li>All computers updated, with antivirus running</li>
+<li>Staff lock their screens when they step away</li>
+</ul>
+
+<h2>Next steps</h2>
+<p style="margin: 0">You can make these fixes yourself, use anyone you like, or ask SafeApex for a flat-price quote. Nothing changes without your written OK. Questions? Email hello@safeapexsecurity.com.</p>
+
+<div class="foot">This report shows what was seen on the check-up date. It lowers risk but is not a guarantee that the business is fully secure. This page is a fictional example for illustration only.</div>
+</div>
+</div>
+<div class="cta">Want a report like this for your office?<br><a href="./#contact">Book your Security Check-Up</a></div>
+</body>
+</html>
