@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#070D18">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%235B9BFF'/%3E%3Cstop offset='1' stop-color='%230B5FFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M32 3 L57 11.5 V30 C57 46.5 46 56.5 32 61 C18 56.5 7 46.5 7 30 V11.5 Z' fill='url(%23g)'/%3E%3Cpath d='M18.5 41 L32 22 L45.5 41' fill='none' stroke='%23fff' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='48' r='3.4' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="css/style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","name":"IT security for dental and medical offices","serviceType":"Cybersecurity check-up","provider":{"@type":"ProfessionalService","name":"SafeApex","url":"https://safeapexsecurity.com/","email":"hello@safeapexsecurity.com"},"areaServed":["Edison, NJ","Metuchen, NJ","Iselin, NJ","Piscataway, NJ","New Brunswick, NJ"],"audience":{"@type":"BusinessAudience","name":"Small dental and medical practices"},"offers":{"@type":"Offer","name":"Founding Security Check-Up","price":"99","priceCurrency":"USD"}}
 </script>
@@ -25,13 +25,9 @@
 
 <header>
 <div class="nav glass">
-<a class="logo" href="./"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="sag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B9BFF"></stop><stop offset="1" stop-color="#0B5FFF"></stop></linearGradient></defs><path d="M32 3 L57 11.5 V30 C57 46.5 46 56.5 32 61 C18 56.5 7 46.5 7 30 V11.5 Z" fill="url(#sag)"></path><path d="M18.5 41 L32 22 L45.5 41" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="32" cy="48" r="3.4" fill="#FFFFFF"></circle></svg><span>Safe<b>Apex</b></span></a>
-<nav>
-<a href="./#services">Services</a>
-<a href="./#pricing">Pricing</a>
-<a href="security-check.html">Free self-check</a>
-<a href="./#contact" class="btn">Book a check-up</a>
-</nav>
+<a class="logo" href="index.html"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="sag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B9BFF"></stop><stop offset="1" stop-color="#0B5FFF"></stop></linearGradient></defs><path d="M32 3 L57 11.5 V30 C57 46.5 46 56.5 32 61 C18 56.5 7 46.5 7 30 V11.5 Z" fill="url(#sag)"></path><path d="M18.5 41 L32 22 L45.5 41" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="32" cy="48" r="3.4" fill="#FFFFFF"></circle></svg><span>Safe<b>Apex</b></span></a>
+<nav class="links" aria-label="Main"><a href="services.html">Services</a><a href="who-we-help.html" class="on" aria-current="page">Who we help</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html" class="btn">Book a check-up</a></nav>
+<details class="mnav"><summary aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7 H20 M4 12 H20 M4 17 H20"/></svg>Menu</summary><div class="menu"><a href="index.html">Home</a><a href="services.html">Services</a><a href="who-we-help.html" class="on">Who we help</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="security-check.html">Free self-check</a><a href="contact.html" class="btn">Book a check-up</a></div></details>
 </div>
 </header>
 
@@ -41,7 +37,7 @@
 <h1>Keep patient records safe without hiring an IT department.</h1>
 <p class="sub">Small practices hold some of the most valuable data there is, and ransomware gangs know it. We check your email, front-desk computers, Wi-Fi and backups, and help with the security side of HIPAA, explained so your office manager can follow it.</p>
 <div class="btns">
-<a href="./#contact" class="btn">Book a $99 check-up</a>
+<a href="contact.html" class="btn">Book a $99 check-up</a>
 <a href="sample-report.html" class="btn-ghost">See a sample report</a>
 <a href="security-check.html" class="btn-ghost">Take the 2-minute self-check</a>
 </div>
@@ -106,15 +102,18 @@
 <h2 class="h2">Find out where your practice stands</h2>
 <p>Book online in 2 minutes, or email <a href="mailto:hello@safeapexsecurity.com">hello@safeapexsecurity.com</a> for a free 15-minute call.</p>
 </div>
-<a href="./#contact" class="btn">Book a check-up</a>
+<a href="contact.html" class="btn">Book a check-up</a>
 </div>
 </section>
 
-<footer>
-<div class="wrap glass bar">
-<span>© 2026 SafeApex · The essence of trust is safety · Edison, New Jersey</span>
-<span>Also for: <a href="tax-preparers.html">Tax preparers</a> · <a href="nonprofits.html">Nonprofits</a> · <a href="privacy.html">Privacy</a></span>
+<footer class="site-foot">
+<div class="fgrid glass">
+<div><a class="logo" href="index.html" style="padding: 0"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="sag2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B9BFF"></stop><stop offset="1" stop-color="#0B5FFF"></stop></linearGradient></defs><path d="M32 3 L57 11.5 V30 C57 46.5 46 56.5 32 61 C18 56.5 7 46.5 7 30 V11.5 Z" fill="url(#sag2)"></path><path d="M18.5 41 L32 22 L45.5 41" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="32" cy="48" r="3.4" fill="#FFFFFF"></circle></svg><span>Safe<b>Apex</b></span></a><p class="blurb">Security check-ups and IT help for small businesses in Edison and Central New Jersey. The essence of trust is safety.</p></div>
+<div><h4>Services</h4><a href="services.html#checkup">Security check-up</a><a href="services.html#care">Monthly Care Plan</a><a href="services.html#it">Everyday IT help</a><a href="pricing.html">Pricing</a><a href="sample-report.html">Sample report</a></div>
+<div><h4>Who we help</h4><a href="tax-preparers.html">Tax preparers</a><a href="dental-medical.html">Dental &amp; medical</a><a href="nonprofits.html">Nonprofits &amp; churches</a><a href="security-check.html">Free self-check</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/safeapexsecurity/" target="_blank" rel="noopener">Instagram</a><a href="privacy.html">Privacy</a></div>
 </div>
+<div class="fbase"><span>&copy; 2026 SafeApex &middot; Edison, New Jersey</span><span>Serving Edison, Metuchen, Iselin, Piscataway, New Brunswick and nearby</span></div>
 </footer>
 </body>
 </html>

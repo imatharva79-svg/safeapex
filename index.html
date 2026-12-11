@@ -3,246 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SafeApex — Security and IT for small businesses</title>
-<meta name="description" content="Security check-ups, IT setup and support for small businesses in Edison and Central New Jersey.">
+<title>SafeApex — Security and IT for small businesses in Edison, NJ</title>
+<meta name="description" content="Security check-ups, IT setup and support for small businesses in Edison and Central New Jersey. Founding check-up $99.">
+<link rel="canonical" href="https://safeapexsecurity.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="SafeApex — Security Check-Ups for Small Businesses">
-<meta property="og:description" content="Security and IT for small offices in Edison and Central NJ. Founding-client pricing: a full check-up for $99.">
+<meta property="og:title" content="SafeApex — Security and IT for small businesses in Edison, NJ">
+<meta property="og:description" content="Security check-ups, IT setup and support for small businesses in Edison and Central New Jersey. Founding check-up $99.">
 <meta property="og:url" content="https://safeapexsecurity.com/">
 <meta property="og:image" content="https://safeapexsecurity.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="SafeApex: security check-ups for small businesses in Edison and Central New Jersey">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://safeapexsecurity.com/og-image.png">
 <meta name="theme-color" content="#070D18">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%235B9BFF'/%3E%3Cstop offset='1' stop-color='%230B5FFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M32 3 L57 11.5 V30 C57 46.5 46 56.5 32 61 C18 56.5 7 46.5 7 30 V11.5 Z' fill='url(%23g)'/%3E%3Cpath d='M18.5 41 L32 22 L45.5 41' fill='none' stroke='%23fff' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='48' r='3.4' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="canonical" href="https://safeapexsecurity.com/">
 <link rel="stylesheet" href="fonts/fonts.css">
-<style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-section{scroll-margin-top:96px}
-body{margin:0;background:#070D18;color:#E6ECF5;font-family:Inter,system-ui,sans-serif;min-height:100vh}
-h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;color:#FFFFFF}
-a{color:#7DB2FF}
-.glow{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.glow span{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
-.glow .b1{width:520px;height:520px;background:#0B5FFF;top:-140px;left:-120px}
-.glow .b2{width:460px;height:460px;background:#6A3DFF;top:30%;right:-160px;opacity:.4}
-.glow .b3{width:420px;height:420px;background:#00B3A4;bottom:-160px;left:25%;opacity:.3}
-.glass{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-radius:18px;-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);box-shadow:0 8px 32px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.08)}
-.wrap{max-width:1160px;margin:0 auto}
-.section{padding:88px 24px}
-.lead{margin:12px 0 40px;font-size:17px;color:#AEBBD0;max-width:640px;line-height:1.6}
-.h2{margin:0;font-size:38px;letter-spacing:-.8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.card{padding:28px}
-.card h3{margin:0 0 10px;font-size:20px}
-.card p{margin:0;font-size:15px;line-height:1.6;color:#AEBBD0}
-.num{margin:0 0 12px!important;font-family:'Space Grotesk',sans-serif;font-size:28px!important;font-weight:700;color:#7DB2FF!important}
-.btn{display:inline-block;background:linear-gradient(135deg,#2B7BFF,#0B5FFF);color:#FFFFFF;text-decoration:none;padding:16px 24px;border-radius:12px;font-weight:600;font-size:16px;box-shadow:0 6px 24px rgba(11,95,255,.45);border:1px solid rgba(255,255,255,.18)}
-.btn:hover{filter:brightness(1.1);color:#FFFFFF}
-.btn-ghost{display:inline-block;color:#FFFFFF;text-decoration:none;padding:16px 24px;border-radius:12px;font-weight:600;font-size:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-.btn-ghost:hover{background:rgba(255,255,255,.12);color:#FFFFFF}
-header{position:sticky;top:12px;z-index:10;padding:0 16px}
-.nav{max-width:1160px;margin:12px auto 0;padding:14px 20px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;border-radius:16px}
-.nav nav{display:flex;flex-wrap:wrap;gap:22px;align-items:center;font-size:15px}
-.nav nav a{color:#C9D3E3;text-decoration:none}
-.nav nav a:hover{color:#FFFFFF}
-.nav nav a.btn{padding:11px 18px;font-size:15px;color:#FFFFFF}
-.dot{width:10px;height:10px;border-radius:50%;flex:none;box-shadow:0 0 10px currentColor}
-.price{padding:32px;display:flex;flex-direction:column;gap:12px}
-.price .tag{margin:0;font-weight:600;color:#AEBBD0}
-.price .amt{margin:0;font-family:'Space Grotesk',sans-serif;font-size:44px;font-weight:700;color:#FFFFFF}
-.price .amt span{font-size:18px;font-weight:500;color:#AEBBD0}
-.price .desc{margin:0;font-size:15px;line-height:1.6;color:#AEBBD0}
-.featured{border:1px solid rgba(91,155,255,.7);background:rgba(11,95,255,.14);box-shadow:0 8px 40px rgba(11,95,255,.3),inset 0 1px 0 rgba(255,255,255,.12)}
-.featured .tag{color:#7DB2FF}
-.faq{display:grid;gap:12px;max-width:860px}
-.faq details{padding:20px 24px}
-.faq summary{cursor:pointer;list-style:none;font-weight:600;font-size:17px;color:#FFFFFF;display:flex;justify-content:space-between;gap:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:'+';color:#7DB2FF;font-size:22px;line-height:1}
-.faq details[open] summary:after{content:'–'}
-.faq details p{margin:12px 0 0;font-size:15px;line-height:1.65;color:#AEBBD0}
-footer a{color:#AEBBD0}
-@media (max-width:860px){header{position:static}}
-@media (max-width:600px){h1{font-size:38px!important}.h2{font-size:30px}.nav nav{gap:14px}}
-@media (prefers-reduced-transparency:reduce){.glass,.btn-ghost{-webkit-backdrop-filter:none;backdrop-filter:none;background:#111B2D}}
-</style>
+<link rel="stylesheet" href="css/style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"SafeApex","slogan":"The essence of trust is safety","description":"Security check-ups, IT setup and support for small businesses in Edison and Central New Jersey.","url":"https://safeapexsecurity.com/","image":"https://safeapexsecurity.com/og-image.png","email":"hello@safeapexsecurity.com","founder":[{"@type":"Person","name":"Atharva Sharma"},{"@type":"Person","name":"Daksh Pandit"}],"address":{"@type":"PostalAddress","addressLocality":"Edison","addressRegion":"NJ","addressCountry":"US"},"areaServed":["Edison, NJ","Metuchen, NJ","Iselin, NJ","Piscataway, NJ","New Brunswick, NJ"],"priceRange":"$99-$299","sameAs":["https://www.instagram.com/safeapexsecurity/"],"makesOffer":{"@type":"Offer","name":"Founding Security Check-Up","price":"99","priceCurrency":"USD"}}
 </script>
 </head>
 <body>
 <div class="glow" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
-
 <header>
 <div class="nav glass">
-<div style="display: flex; align-items: center; gap: 10px">
-<svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="sag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B9BFF"></stop><stop offset="1" stop-color="#0B5FFF"></stop></linearGradient></defs><path d="M32 3 L57 11.5 V30 C57 46.5 46 56.5 32 61 C18 56.5 7 46.5 7 30 V11.5 Z" fill="url(#sag)"></path><path d="M18.5 41 L32 22 L45.5 41" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="32" cy="48" r="3.4" fill="#FFFFFF"></circle></svg>
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.3px; color: #FFFFFF">Safe<span style="color: #5B9BFF">Apex</span></span>
-</div>
-<nav>
-<a href="#services">Services</a>
-<a href="#trust">Our promises</a>
-<a href="#pricing">Pricing</a>
-<a href="#about">About</a>
-<a href="#faq">FAQ</a>
-<a href="#contact" class="btn">Book a check-up</a>
-</nav>
+<a class="logo" href="index.html"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="sag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B9BFF"></stop><stop offset="1" stop-color="#0B5FFF"></stop></linearGradient></defs><path d="M32 3 L57 11.5 V30 C57 46.5 46 56.5 32 61 C18 56.5 7 46.5 7 30 V11.5 Z" fill="url(#sag)"></path><path d="M18.5 41 L32 22 L45.5 41" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="32" cy="48" r="3.4" fill="#FFFFFF"></circle></svg><span>Safe<b>Apex</b></span></a>
+<nav class="links" aria-label="Main"><a href="services.html">Services</a><a href="who-we-help.html">Who we help</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html" class="btn">Book a check-up</a></nav>
+<details class="mnav"><summary aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7 H20 M4 12 H20 M4 17 H20"/></svg>Menu</summary><div class="menu"><a href="index.html" class="on">Home</a><a href="services.html">Services</a><a href="who-we-help.html">Who we help</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="security-check.html">Free self-check</a><a href="contact.html" class="btn">Book a check-up</a></div></details>
 </div>
 </header>
-
-<section style="padding: 72px 24px 88px">
-<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 999 1 520px; min-width: 0">
-<p style="margin: 0 0 16px; color: #7DB2FF; font-weight: 600; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase">The essence of trust is safety</p>
-<h1 style="margin: 0; font-size: 56px; line-height: 1.05; letter-spacing: -1.5px">Security and IT for small businesses that don't have an IT person.</h1>
-<p style="margin: 24px 0 0; font-size: 19px; line-height: 1.6; color: #C9D3E3; max-width: 560px">We lock down your email, devices, Wi-Fi and backups, set up your tech the right way, and help when something breaks. Plain English, flat prices, no long contracts. Based in Edison, serving Central Jersey.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px">
-<a href="#contact" class="btn">Get a Security Check-Up</a>
-<a href="#services" class="btn-ghost">See services</a>
-<a href="sample-report.html" class="btn-ghost">See a sample report</a>
+<main>
+<section class="section" style="padding-top: 56px">
+<div class="wrap split">
+<div>
+<p class="eyebrow">Security &amp; IT for small businesses &middot; Edison, NJ</p>
+<h1 class="home-h1">Protect your business without hiring an IT department.</h1>
+<p style="margin: 20px 0 0; font-size: 19px; line-height: 1.6; color: #C9D3E3; max-width: 560px">A 2-hour security check-up, a plain-English report, and IT help when you need it. Flat prices, no contracts.</p>
+<div class="btns"><a href="contact.html" class="btn">Book a $99 check-up</a><a href="security-check.html" class="btn-ghost">Free 2-minute self-check</a></div>
+<p class="fine">Founding price for our first 10 businesses. You pay only when the report is delivered.</p>
 </div>
-<p style="margin: 20px 0 0; font-size: 15px; color: #AEBBD0">Not sure where you stand? <a href="security-check.html" style="color: #7DB2FF; font-weight: 600; text-decoration: none">Take the free 2-minute security self-check &rarr;</a></p>
-</div>
-<div class="glass" style="flex: 1 1 340px; padding: 28px">
-<p style="margin: 0 0 16px; font-weight: 600; font-size: 15px; color: #FFFFFF">What a check-up looks at</p>
-<div style="display: flex; flex-direction: column; gap: 14px; font-size: 15px; color: #C9D3E3">
-<div style="display: flex; gap: 12px; align-items: center"><span class="dot" style="background: #3FB97A; color: #3FB97A"></span>Email accounts and multi-factor login</div>
-<div style="display: flex; gap: 12px; align-items: center"><span class="dot" style="background: #F2B33D; color: #F2B33D"></span>Passwords and shared logins</div>
-<div style="display: flex; gap: 12px; align-items: center"><span class="dot" style="background: #3FB97A; color: #3FB97A"></span>Laptops, updates and antivirus</div>
-<div style="display: flex; gap: 12px; align-items: center"><span class="dot" style="background: #E5534B; color: #E5534B"></span>Wi-Fi, router and remote access</div>
-<div style="display: flex; gap: 12px; align-items: center"><span class="dot" style="background: #F2B33D; color: #F2B33D"></span>Backups and whether they restore</div>
-</div>
-<p style="margin: 20px 0 0; font-size: 13px; color: #8A9AB3">You get a 1-page report: green, yellow, red, with the top 5 fixes.</p>
-</div>
+<div><div class="report" role="img" aria-label="Example of a SafeApex 1-page report"><div class="rh">Security Check-Up Report <span>Sample</span></div><div class="row"><span>Email and multi-factor login</span><span class="pill r">Red</span></div><div class="row"><span>Passwords and shared logins</span><span class="pill y">Yellow</span></div><div class="row"><span>Computers and updates</span><span class="pill g">Green</span></div><div class="row"><span>Wi-Fi and router</span><span class="pill y">Yellow</span></div><div class="row"><span>Backups</span><span class="pill g">Green</span></div><p class="fix"><b>Top fix:</b> turn on multi-factor login for every email account. About 1 hour.</p></div><a class="report-link" href="sample-report.html">See the full sample report &rarr;</a></div>
 </div>
 </section>
-
-<section id="services" class="section">
-<div class="wrap">
-<h2 class="h2">Services</h2>
-<p class="lead">Start with a check-up. Keep what you need.</p>
-<div class="grid">
-<div class="glass card"><h3>Security Check-Up</h3><p>A 2-hour review of your accounts, devices, network and backups, with a plain-English report and the fixes that matter most.</p></div>
-<div class="glass card"><h3>Office Tech Setup</h3><p>Google Workspace or Microsoft 365, business email on your domain, new laptops, printers and shared drives, set up securely from day one.</p></div>
-<div class="glass card"><h3>Compliance Paperwork</h3><p>Written security plans for tax preparers under the FTC Safeguards Rule, and basic HIPAA security checklists for medical and dental offices.</p></div>
-<div class="glass card"><h3>Phishing and Scam Training</h3><p>A short session for your staff on fake invoices, wire-fraud emails and texts, plus practice emails so they learn to spot them.</p></div>
-<div class="glass card"><h3>AI Setup, Done Safely</h3><p>AI tools that save your team hours, like auto-replies and document helpers, with a simple AI use policy so client data never ends up where it shouldn't.</p></div>
-<div class="glass card"><h3>Monthly Care Plan</h3><p>Updates and patch checks, tested backups, breach alerts for your email domain, a 1-page monthly status report, a quarterly review, and a reply within 1 business day.</p></div>
-<div class="glass card" style="grid-column: 1 / -1"><h3>Everyday IT Help</h3><p>Computers, printers, Wi-Fi, email accounts, new laptops, slow or infected PCs, phones set up for work email, and moving files and backups. From $60 an hour for founding clients, or one flat quote. If a job is outside what we do, like cabling, hardware repair or custom software, we will tell you up front and point you to someone good.</p></div>
+<section class="section" style="padding-top: 0"><div class="wrap"><div class="badges"><div class="badge glass"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3 H14 L19 8 V21 H7 Z"/><path d="M14 3 V8 H19"/><path d="M10 13 H16 M10 17 H16"/></svg></span>Written permission first</div><div class="badge glass"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12 L20 3 M17 6 L19.5 8.5 M15 8 L17 10"/></svg></span>We never ask for passwords</div><div class="badge glass"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 V4 H11 L21 14 L13 22 Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>Flat prices, no contracts</div><div class="badge glass"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 C7 15 5 12 5 9 A7 7 0 0 1 19 9 C19 12 17 15 12 21 Z"/><circle cx="12" cy="9" r="2.5"/></svg></span>Local founders, not a call center</div></div></div></section><section class="section" style="padding-top: 0"><div class="wrap"><h2 class="h2">How it works</h2><p class="lead">Three steps. You stay in control the whole time.</p><div class="steps"><div class="glass step"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4 V3 H15 V4 M9 10 H15 M9 14 H15 M9 18 H13"/></svg></span><p class="n">Step 1</p><h3>Book in 2 minutes</h3><p>Tell us about your office. We reply within 2 business days.</p></div><div class="glass step"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20 L16 16"/></svg></span><p class="n">Step 2</p><h3>2-hour check-up</h3><p>We look, we don&rsquo;t touch. Nothing changes without your OK.</p></div><div class="glass step"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3 H14 L19 8 V21 H7 Z"/><path d="M14 3 V8 H19"/><path d="M10 13 H16 M10 17 H16"/></svg></span><p class="n">Step 3</p><h3>Your 1-page report</h3><p>Green, yellow and red, plus your top 5 fixes, within 2 days.</p></div></div></div></section><section class="section" style="padding-top: 0"><div class="wrap"><h2 class="h2">What we do</h2><p class="lead">Start with a check-up. Add only what you need.</p><div class="grid g3"><a class="glass card" href="services.html#checkup"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L20 6 V11 C20 16 16.5 19.5 12 21 C7.5 19.5 4 16 4 11 V6 Z"/><path d="M9 12 L11 14 L15 10"/></svg></span><h3>Security Check-Up</h3><p>Email, devices, Wi-Fi and backups reviewed in 2 hours.</p></a><a class="glass card" href="services.html#care"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10 H20 M8 3 V7 M16 3 V7"/><path d="M9 15 L11 17 L15 13"/></svg></span><h3>Monthly Care Plan</h3><p>Updates, tested backups and alerts, from $79 a month.</p></a><a class="glass card" href="services.html#setup"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19 H22"/></svg></span><h3>Office Tech Setup</h3><p>Email, laptops and shared drives, set up securely.</p></a><a class="glass card" href="services.html#compliance"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3 H14 L19 8 V21 H7 Z"/><path d="M14 3 V8 H19"/><path d="M10 13 H16 M10 17 H16"/></svg></span><h3>Compliance Paperwork</h3><p>Security plans for tax, medical and dental offices.</p></a><a class="glass card" href="services.html#training"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7 L12 13 L21 7"/></svg></span><h3>Scam Training</h3><p>Teach your team to spot fake invoices and phishing.</p></a><a class="glass card" href="services.html#it"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3 A4 4 0 0 0 19.7 11.3 L11 20 A2.1 2.1 0 0 1 8 17 L16.7 8.3"/><path d="M14.7 6.3 L17 4 L20 7 L17.7 9.3"/></svg></span><h3>Everyday IT Help</h3><p>Slow PCs, printers, Wi-Fi and more, from $60 an hour.</p></a></div><p style="margin: 22px 0 0"><a href="services.html" class="more">See all services &rarr;</a></p></div></section><section class="section" style="padding-top: 0"><div class="wrap"><h2 class="h2">Built for offices like yours</h2><p class="lead">Small offices of 2 to 20 people that handle sensitive information.</p><div class="grid"><a class="glass card" href="tax-preparers.html"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 V21"/><path d="M17 7 C17 5 15 4 12 4 C9 4 7 5.5 7 7.5 C7 12 17 10 17 15.5 C17 17.5 15 19 12 19 C9 19 7 18 7 16"/></svg></span><h3>Tax preparers</h3><p>FTC Safeguards Rule and your written security plan.</p><span class="more">Learn more &rarr;</span></a><a class="glass card" href="dental-medical.html"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 C5 15 3 11.5 3 8.5 A4.5 4.5 0 0 1 12 6.5 A4.5 4.5 0 0 1 21 8.5 C21 11.5 19 15 12 20 Z"/></svg></span><h3>Dental &amp; medical</h3><p>HIPAA security basics and patient data.</p><span class="more">Learn more &rarr;</span></a><a class="glass card" href="nonprofits.html"><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20 C2.5 16 5.5 14 9 14 C12.5 14 15.5 16 15.5 20"/><path d="M16 4.5 A3.5 3.5 0 0 1 16 11.5 M18.5 14.5 C20.5 15.5 21.5 17.5 21.5 20"/></svg></span><h3>Nonprofits &amp; churches</h3><p>Stop gift-card scams and protect donor data.</p><span class="more">Learn more &rarr;</span></a></div></div></section><section class="section" style="padding-top: 0"><div class="wrap"><h2 class="h2">Simple pricing</h2><p class="lead">You always know the price before we start.</p><div class="prices"><div class="glass price featured"><p class="tag">Security Check-Up</p><p class="amt">$99</p><p class="was">Founding price &middot; regular $199</p></div><div class="glass price"><p class="tag">Monthly Care Plan</p><p class="amt">$79<span>/mo</span></p><p class="was">Up to 5 people &middot; cancel any time</p></div><div class="glass price"><p class="tag">Setups and fixes</p><p class="amt">Flat fee</p><p class="was">Quoted before any work starts</p></div></div><p style="margin: 22px 0 0"><a href="pricing.html" class="more">See full pricing &rarr;</a></p></div></section><section class="section" style="padding-top: 0"><div class="wrap"><div class="glass split" style="padding: 36px; gap: 32px"><div style="flex: 1 1 260px; display: flex; gap: 14px"><span class="ava">AS</span><span class="ava" style="background: linear-gradient(135deg, #00B3A4, #2B7BFF)">DP</span></div><div style="flex: 3 1 420px"><h2 class="h2" style="font-size: 30px">Hi, we&rsquo;re Atharva and Daksh.</h2><p style="margin: 10px 0 0; color: #C9D3E3; font-size: 17px; line-height: 1.6">Two NJIT founders who started SafeApex to give small offices the same security basics big companies have, explained clearly. You always deal with us directly.</p><a href="about.html" class="more">Meet the founders &rarr;</a></div></div></div></section><section class="section" style="padding-top: 0"><div class="wrap"><div class="glass featured cta"><div style="flex: 999 1 460px"><h2 class="h2">Find out where your office stands</h2><p>A 2-hour check-up and a 1-page report. $99 for our first 10 businesses, paid only when the report is delivered.</p></div><div class="btns" style="margin: 0"><a href="contact.html" class="btn">Book a check-up</a><a href="security-check.html" class="btn-ghost">Free 2-minute self-check</a></div></div></div></section>
+</main>
+<footer class="site-foot">
+<div class="fgrid glass">
+<div><a class="logo" href="index.html" style="padding: 0"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="sag2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B9BFF"></stop><stop offset="1" stop-color="#0B5FFF"></stop></linearGradient></defs><path d="M32 3 L57 11.5 V30 C57 46.5 46 56.5 32 61 C18 56.5 7 46.5 7 30 V11.5 Z" fill="url(#sag2)"></path><path d="M18.5 41 L32 22 L45.5 41" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="32" cy="48" r="3.4" fill="#FFFFFF"></circle></svg><span>Safe<b>Apex</b></span></a><p class="blurb">Security check-ups and IT help for small businesses in Edison and Central New Jersey. The essence of trust is safety.</p></div>
+<div><h4>Services</h4><a href="services.html#checkup">Security check-up</a><a href="services.html#care">Monthly Care Plan</a><a href="services.html#it">Everyday IT help</a><a href="pricing.html">Pricing</a><a href="sample-report.html">Sample report</a></div>
+<div><h4>Who we help</h4><a href="tax-preparers.html">Tax preparers</a><a href="dental-medical.html">Dental &amp; medical</a><a href="nonprofits.html">Nonprofits &amp; churches</a><a href="security-check.html">Free self-check</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/safeapexsecurity/" target="_blank" rel="noopener">Instagram</a><a href="privacy.html">Privacy</a></div>
 </div>
-</div>
-</section>
-
-<section id="industries" style="padding: 0 24px 88px">
-<div class="wrap">
-<h2 class="h2">Built for offices like yours</h2>
-<p class="lead">We know the rules and risks for the businesses we serve most.</p>
-<div class="grid">
-<a class="glass card" href="tax-preparers.html" style="text-decoration: none"><h3>Tax preparers &rarr;</h3><p>FTC Safeguards Rule, your written security plan (WISP) and the IRS checklist, in plain English.</p></a>
-<a class="glass card" href="dental-medical.html" style="text-decoration: none"><h3>Dental and medical &rarr;</h3><p>HIPAA security basics, front-desk computers, patient Wi-Fi and backups that actually restore.</p></a>
-<a class="glass card" href="nonprofits.html" style="text-decoration: none"><h3>Nonprofits and churches &rarr;</h3><p>Stop gift-card and payment scams, clean up shared logins and protect donor data.</p></a>
-<a class="glass card featured" href="security-check.html" style="text-decoration: none"><h3>Free 2-minute self-check &rarr;</h3><p>10 quick questions, an instant green, yellow or red score and your top 3 risks. Nothing is sent anywhere.</p></a>
-</div>
-</div>
-</section>
-
-<section id="how" style="padding: 0 24px 88px">
-<div class="wrap">
-<h2 class="h2">How it works</h2>
-<p class="lead">Three steps. You stay in control the whole time.</p>
-<div class="grid">
-<div class="glass card"><p class="num">1</p><h3>Book with a 2-minute form</h3><p>Tell us about your office. We reply within 2 business days to pick a time.</p></div>
-<div class="glass card"><p class="num">2</p><h3>2-hour check-up, nothing changed</h3><p>You sign a one-page permission form first. We only look and take notes. Your staff type their own passwords.</p></div>
-<div class="glass card"><p class="num">3</p><h3>1-page report within 2 days</h3><p>Green, yellow, red for each area, plus your top 5 fixes. Fix them yourself, or have us help. <a href="sample-report.html">See a sample report</a>.</p></div>
-</div>
-</div>
-</section>
-
-<section id="trust" style="padding: 0 24px 88px">
-<div class="wrap">
-<h2 class="h2">Why you can trust us</h2>
-<p class="lead">Letting someone look at your systems is a big ask. These are the rules we put in writing and sign before every job.</p>
-<div class="grid">
-<div class="glass card"><p class="num">&#10003;</p><h3>Written permission first</h3><p>Nothing is checked until you sign a one-page form that lists exactly what we will and won't look at.</p></div>
-<div class="glass card"><p class="num">&#10003;</p><h3>We look, we don't touch</h3><p>The check-up changes nothing. Any fix happens only after you say yes in writing, and only once a working backup exists.</p></div>
-<div class="glass card"><p class="num">&#10003;</p><h3>Your passwords stay yours</h3><p>We never ask you to write down or send a password. Your staff type their own, and any temporary access is removed when we finish.</p></div>
-<div class="glass card"><p class="num">&#10003;</p><h3>Your data stays private</h3><p>We don't copy, keep or share your files, customer data or passwords. The report goes only to the person who signs.</p></div>
-<div class="glass card"><p class="num">&#10003;</p><h3>Clear price, no contract</h3><p>You know the price before we start. You can stop at any time, and you owe nothing if we stop before the report is delivered.</p></div>
-<div class="glass card"><p class="num">&#10003;</p><h3>Real, local people</h3><p>You deal directly with the two founders, Atharva Sharma and Daksh Pandit, not a call center. Email any time with questions.</p></div>
-</div>
-</div>
-</section>
-
-<section id="pricing" class="section" style="padding-top: 0">
-<div class="wrap">
-<h2 class="h2">Launch pricing</h2>
-<p class="lead">SafeApex is new, so our first 10 businesses get founding-client prices. In return, we ask for an honest review if you're happy with the work.</p>
-<div class="grid">
-<div class="glass price featured"><p class="tag">Founding Check-Up · first 10 businesses</p><p class="amt">$99</p><p class="desc">A full 2-hour Security Check-Up and 1-page report with your top 5 fixes. Regular price $199 for up to 10 people, $299 for 11 to 20. No contract. <a href="sample-report.html">See a sample report</a>.</p></div>
-<div class="glass price"><p class="tag">Founding Care Plan</p><p class="amt">$79<span>/mo</span></p><p class="desc">For up to 5 people: updates, tested backups, breach alerts, a monthly status report and a quarterly review. Regular price $30 per user per month ($99 minimum). Cancel any time.</p></div>
-<div class="glass price"><p class="tag">Setups and fixes</p><p class="amt">Flat fee</p><p class="desc">Office tech setup, fixes, security plans and training, quoted as one flat price before any work starts. No surprise bills.</p></div>
-</div>
-<p class="lead" style="margin: 24px 0 0">For comparison, managed IT firms typically charge $100 to $200 per user per month. Not sure what you need? Start with a free 15-minute call.</p>
-</div>
-</section>
-
-<section id="about" class="section">
-<div class="wrap glass" style="display: flex; flex-wrap: wrap; gap: 48px; padding: 40px">
-<div style="flex: 1 1 320px">
-<h2 class="h2">Local, and actually reachable</h2>
-</div>
-<div style="flex: 2 1 480px; font-size: 17px; line-height: 1.7; color: #C9D3E3">
-<p style="margin: 0 0 16px">SafeApex was started by founders Atharva Sharma and Daksh Pandit, two college friends who saw how many small offices are left to handle security on their own. Both study at NJIT: Atharva, an Edison local, in Information Technology with a cybersecurity concentration, and Daksh in fintech &amp; AI.</p>
-<p style="margin: 0 0 16px">Big IT firms are built for companies with hundreds of people. Small offices get left with a nephew, a YouTube video, or nothing. SafeApex exists to give a 5-person office the same basics a big company has, explained clearly, at a price that makes sense.</p>
-<p style="margin: 0">Every job starts with your written permission and a clear scope. Your data stays yours.</p>
-</div>
-</div>
-</section>
-
-<section id="faq" class="section" style="padding-top: 0">
-<div class="wrap">
-<h2 class="h2">Questions people ask</h2>
-<p class="lead">Straight answers before you book.</p>
-<div class="faq">
-<details class="glass"><summary>Do you need my passwords?</summary><p>No. We never ask you to write down or send a password. When we need to see a setting, you or your staff log in and we look over your shoulder. Any temporary access we use is removed when we finish.</p></details>
-<details class="glass"><summary>Will the check-up slow down or break anything?</summary><p>No. The check-up only looks at settings and takes notes. Nothing is installed, changed or deleted, so your team can keep working while we're there.</p></details>
-<details class="glass"><summary>What if you find something serious?</summary><p>We tell you right away, in plain English, and explain what it means for your business. Nothing gets fixed without your written OK, and only after a working backup exists.</p></details>
-<details class="glass"><summary>Other IT companies offer free assessments. Why pay $99?</summary><p>Free assessments from larger IT firms are usually the first step of a sales pitch for contracts that start around $1,000 a month. Ours is a real 2-hour, hands-on check-up with a written report you keep, whether or not you ever buy anything else. No pressure, no contract, and we work with offices as small as 2 people.</p></details>
-<details class="glass"><summary>Do I have to buy the Care Plan or any fixes?</summary><p>No. The report is yours to keep. You can fix the items yourself, hand them to someone else, or ask us for a flat-fee quote. The Care Plan is optional and you can cancel any time.</p></details>
-<details class="glass"><summary>When do I pay?</summary><p>You pay the $99 founding price when the report is delivered. If the check-up stops before the report is delivered, nothing is owed.</p></details>
-<details class="glass"><summary>Who actually does the work?</summary><p>The founders, Atharva Sharma and Daksh Pandit, do every check-up themselves. There are no subcontractors and no call center.</p></details>
-<details class="glass"><summary>What happens to the information I give you?</summary><p>It's used only to contact you and do the work you asked for. We don't sell or share it, and we don't copy or keep your files or customer data. See our <a href="privacy.html">privacy note</a> for details.</p></details>
-</div>
-</div>
-</section>
-
-<section id="contact" class="section" style="padding-top: 0">
-<div class="wrap glass featured" style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center; padding: 40px">
-<div style="flex: 999 1 480px">
-<h2 class="h2">Book your Security Check-Up</h2>
-<p style="margin: 12px 0 0; font-size: 17px; line-height: 1.6; color: #C9D3E3">Tell us a little about your office and we'll set up a time. Most check-ups happen within a week.</p>
-</div>
-<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; font-size: 17px">
-<a href="https://docs.google.com/forms/d/e/1FAIpQLSeHFP6ZulIYnjLdXWj3z4q6luxTOs0GetOoBGK_3bY-4ZkRBw/viewform" target="_blank" rel="noopener" class="btn" style="text-align: center">Book a check-up (2-minute form)</a>
-<p style="margin: 0; font-size: 15px; color: #C9D3E3; text-align: center">Not ready to book? Email <a href="mailto:hello@safeapexsecurity.com" style="color: #7DB2FF; text-decoration: none; font-weight: 600">hello@safeapexsecurity.com</a> for a free 15-minute call.</p>
-<p style="margin: 0; font-size: 15px; color: #C9D3E3; text-align: center">Follow us on Instagram: <a href="https://www.instagram.com/safeapexsecurity/" target="_blank" rel="noopener" style="color: #7DB2FF; text-decoration: none; font-weight: 600">@safeapexsecurity</a></p>
-<p style="margin: 0; font-size: 14px; color: #8A9AB3; text-align: center">We reply within 2 business days. Your answers go only to SafeApex and are never shared.</p>
-</div>
-</div>
-</section>
-
-<footer style="padding: 0 16px 24px">
-<div class="wrap glass" style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; padding: 20px 24px; font-size: 14px; color: #8A9AB3; border-radius: 14px">
-<span>© 2026 SafeApex · The essence of trust is safety · Edison, New Jersey</span>
-<span>Serving Edison, Metuchen, Iselin, Piscataway, New Brunswick and nearby · <a href="https://www.instagram.com/safeapexsecurity/" target="_blank" rel="noopener">Instagram</a> · <a href="privacy.html">Privacy</a></span>
-<span style="flex-basis: 100%">For: <a href="tax-preparers.html">Tax preparers</a> · <a href="dental-medical.html">Dental &amp; medical</a> · <a href="nonprofits.html">Nonprofits</a> · <a href="security-check.html">Free self-check</a></span>
-</div>
+<div class="fbase"><span>&copy; 2026 SafeApex &middot; Edison, New Jersey</span><span>Serving Edison, Metuchen, Iselin, Piscataway, New Brunswick and nearby</span></div>
 </footer>
-
 </body>
 </html>
